@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <script src="https://www.google.com/recaptcha/api.js" type="6b81677f9de966de3af51769-text/javascript"></script>
+
+    <!-- Google Tag Manager -->
+    <script type="6b81677f9de966de3af51769-text/javascript">(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-55KDLB');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Facebook Pixel Code -->
+    <script type="6b81677f9de966de3af51769-text/javascript">
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '461784744318776');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=461784744318776&ev=PageView&noscript=1" /></noscript>
+    <!-- End Facebook Pixel Code -->
+
+    <link href="https://fonts.googleapis.com/css?family=David+Libre|Droid+Sans:400,700|Playfair+Display+SC"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://2.datingadviceguru.com/sp/css-js/main.css">
+
+
+    <link rel="stylesheet" href="https://2.datingadviceguru.com/sp/css-js/top-custom.css">
+    <script type="6b81677f9de966de3af51769-text/javascript" src="https://2.datingadviceguru.com/sp/css-js/header1.js"></script>
+
+
+    <style>
+        #mobile_footer {
+            display: none;
+        }
+
+        .font-headline,
+        .font-novo {
+            font-family: Arial Black, sans-serif;
+            font-weight: bold;
+        }
+
+        #top_div {
+            background: #FFF9F7;
+        }
+
+        h3.partner {
+            text-align: center;
+            font-weight: bold;
+            color: #696969;
+            font-size: 1.5em;
+        }
+
+        h3.partner_top {
+            text-align: center;
+            display: inline-block;
+            font-weight: normal;
+            background: #696969;
+            color: white;
+            font-size: 1.15em;
+            padding: 4px 30px;
+            margin-bottom: 15px;
+            -webkit-border-radius: 8px;
+            -moz-border-radius: 8px;
+            border-radius: 8px;
+        }
+
+        h3.partner_top span {
+            text-transform: capitalize;
+            font-weight: bold;
+        }
+
+        .arrowright {
+            display: inline-block;
+            font-size: 26px;
+            font-weight: bold;
+            color: #cc0000;
+            margin-left: -24px;
+            line-height: 18px;
+        }
+
+        img.test_right {
+            float: right;
+            width: 70px;
+            margin: 5px 0px 5px 10px;
+        }
+
+        .success_stories {
+            padding: 15px 0px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .well h3 {
+            margin-top: 0;
+        }
+
+        img.guarantee {
+            width: 80px;
+            float: right;
+            margin-left: 5px;
+            margin-top: -10px;
+        }
+
+        img.guarantee2 {
+            width: 90px;
+            float: right;
+            margin-left: 5px;
+            margin-top: -10px;
+        }
+
+        img.security_seal {
+            width: 232px;
+            float: right;
+        }
+
+        .right_part {
+            border-left: 1px solid #ccc;
+            padding-left: 20px;
+        }
+
+        .left_part {
+            padding-right: 15px;
+        }
+
+        .footer #clickbank_text {
+            background: #FFF9F7;
+        }
+
+        .well_thin {
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+
+        .tobox {
+            padding: 0 10%;
+        }
+
+        @media (max-width: 600px) {
+            #mobile_footer {
+                background: rgba(0, 0, 0, .3);
+                position: fixed;
+                bottom: 0;
+                min-height: 20px;
+                padding: 10px;
+                text-align: center;
+                width: 100%;
+            }
+
+            #mobile_footer a.learn {
+                display: inline-block;
+                padding: 5px 13px;
+                border: 1px solid #cc0000;
+                border-radius: 5px 5px 5px 5px;
+                -moz-border-radius: 5px 5px 5px 5px;
+                -webkit-border-radius: 5px 5px 5px 5px;
+                background: #cc0000;
+                text-decoration: none;
+                font-weight: bold;
+                color: white;
+                font-size: 1.2em;
+            }
+
+            #mobile_footer a.learn:hover {
+                background: white;
+                color: #cc0000;
+            }
+
+            #sitelock_shield_logo {
+                display: none;
+            }
+
+            .tobox {
+                padding: 0 0;
+            }
+
+            .left_part {
+                padding-right: 0;
+                padding-left: 0;
+            }
+
+            .right_part {
+                border-left: 0px;
+                padding-left: 0;
+            }
+
+            img.guarantee2 {
+                margin-top: 0;
+            }
+
+            .bullet-points {
+                padding-left: 20px;
+            }
+
+            img.security_seal {
+                margin-right: -20px;
+                width: 180px;
+            }
+        }
+    </style>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js" type="6b81677f9de966de3af51769-text/javascript"></script>
+    <script type="6b81677f9de966de3af51769-text/javascript">
+        function scrollToAnchor(aid, num) {
+            var aTag = $("a[name='" + aid + "']");
+            $('html,body').animate({ scrollTop: aTag.offset().top + num }, 'slow');
+        }
+
+        function GoToBottom() {
+            document.getElementById('orderContent').style.display = 'block';
+            scrollToAnchor('buy_now', -5);
+        }
+
+    </script>
+
+
+</head>
+
+<body class="clearHeader">
+<div class="background-container-overlay" id="campaignOverlay">
+    <a href="https://hop.clickbank.net/?affiliate=ombotaq&vendor=203724420">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_desktop.png" class="modal-img-custom desktop-only" alt="Promo">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_mobile.png" class="modal-img-custom mobile-only" alt="Promo">
+    </a>
+</div>
+
+    <script type="6b81677f9de966de3af51769-text/javascript">
+        if (window.location.protocol == "http:") {
+            window.location = document.URL.replace("http://", "https://");
+        }
+    </script>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-55KDLB" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="fullHeightPage">
+
+        <div id="videoContainer">
+            <div id="top_div">
+                <!--<div class="video-overlay">
+            <div class="container">
+            </div>
+        </div>-->
+            </div>
+        </div>
+        <div class="hero-container subtle-bg">
+            <div class="hero-sub-container">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-24 col-md-offset-3 col-lg-22 col-lg-offset-4">
+
+
+                            <h2 class="text-center font-white font-headline" style="color:#CC0000 !important">
+                                How To<br>Stop His Lies...</h2>
+                            <div class="centered" style="display:none">
+                                <button id="restartVideo">
+                                    <img src="https://2.datingadviceguru.com/sp/images/restart.png" alt=""> RESTART VIDEO
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-20 col-md-offset-5">
+                            <div class="videoWrapper">
+
+                                <div style="padding:56.25% 0 0 0;position:relative;"><iframe
+                                        src="https://player.vimeo.com/video/233908297?autoplay=1&title=0&byline=0&portrait=0"
+                                        style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0"
+                                        webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>
+                                <script src="https://player.vimeo.com/api/player.js" type="6b81677f9de966de3af51769-text/javascript"></script>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="clear:both;"></div>
+
+                    <div id="go2salespage"
+                        style="background:white; text-align:center; font-weight: 600; margin:14px; font-size: 1.2em; position:relative;">
+                        Want To READ This Instead? <a href="#"
+                            style="text-decoration:underline;" target="_blank"><strong>CLICK HERE</strong></a></div>
+
+
+                    <br>
+
+
+
+                    <div id="hidden_reveal" class="row" style="display:none;">
+                        <div class="col-md-20 col-md-offset-5">
+                            <a id="submitBtn" class="submitbtn">
+                                <a href="#"><img src="https://2.datingadviceguru.com/sp/images/getaccessnow.gif"
+                                        class="img-responsive" alt="Get Access Now" style="margin:0 auto" /></a>
+                            </a>
+                        </div>
+                        <br>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="vslContent" class="content-block">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-24 col-md-offset-3">
+                        <h3 class="center-text section-title">In This Video, You'll Learn:</h3>
+                        <div class="row">
+                            <div class="col-md-12 col-md-offset-3" style="margin-bottom:25px;">
+                                <table border="0" width="100%">
+                                    <tr>
+                                        <td width="140" align="center" valign="middle"><img border="0"
+                                                src="https://2.datingadviceguru.com/sp/files/1-learn1_image-pphrases1-1a.jpg" style="max-width:100%">
+                                        </td>
+                                        <td align="left" valign="top" width="*">
+                                            <strong style="font-size:1.1em;"><u>Get Him To Adore
+                                                    You</u></strong><BR>Adoration leads to one of the key things a woman
+                                            wants in a relationship - to feel special, to know that she is the one and
+                                            the only one - <b>Find out how to get this adoration...</b>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="col-md-12" style="margin-bottom:25px;">
+                                <table border="0" width="100%">
+                                    <tr>
+                                        <td width="140" align="center" valign="middle"><img border="0"
+                                                src="https://2.datingadviceguru.com/sp/files/1-learn3_image-pphrases1-2.jpg" style="max-width:100%">
+                                        </td>
+                                        <td align="left" valign="top" width="*">
+                                            <strong style="font-size:1.1em;"><u>Flick His Obsession
+                                                    Switch...</u></strong><BR>His Obsession Switch is the secret reason
+                                            that man fall head-over-heels in love with a women - <b>Find out what it is
+                                                in this video...</b>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12 col-md-offset-3" style="margin-bottom:25px;">
+                                <table border="0" width="100%">
+                                    <tr>
+                                        <td width="140" align="center" valign="middle"><img border="0"
+                                                src="https://2.datingadviceguru.com/sp/files/1-learn2_image-pphrases1-3.jpg" style="max-width:100%">
+                                        </td>
+                                        <td align="left" valign="top" width="*">
+                                            <strong style="font-size:1.1em;"><u>Discover The Passion
+                                                    Phrases</u></strong><BR>In this video, I'll show you how these
+                                            innocent phrases will shut off all his excuses and make him dive in
+                                            headfirst to your relationship...
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="col-md-12">
+                                <table border="0" width="100%">
+                                    <tr>
+                                        <td width="140" align="center" valign="middle"><img border="0"
+                                                src="https://2.datingadviceguru.com/sp/files/1-learn4_image-pphrases1-4.jpg" style="max-width:100%">
+                                        </td>
+                                        <td align="left" valign="top" width="*">
+                                            <strong style="font-size:1.1em;"><u>Is He Lying To You...?</u></strong><BR>A
+                                            recent discovery exposes beyond a shadow of a doubt the <b>real</b> reason a
+                                            man resists a loving relationship...
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <br>
+            </div>
+            <br>
+            <br>
+        </div>
+
+    </div>
+
+    <a name="buy_now"> </a>
+    <div class="checkout-body" id="orderContent">
+        <div class="container" id="page-content">
+            <div class="row">
+                <div class="col-sm-30 tobox">
+                    <div class="well">
+                        <h3 class="font-novo" style="color:#cc0000; text-align:center;">Here's What You're Going To Get
+                            ...</h3>
+                        <br>
+                        <div style="text-align:center;"><img src="https://2.datingadviceguru.com/sp/files/PassionPhrases-CompleteProgram-UGM.png"
+                                class="img-max-width" alt="product box"></div>
+                        <br>
+                        <h5 class="font-bold font-novo">The Complete "Passion Phrases" Program</h5>
+                        <ul class="bullet-points">
+                            <li>The Passion Phrases eBooks - Obsess His Mind, Capture His Heart</li>
+                            <li>Get Him Hooked Bundle - Value: $47</li>
+                            <li>Ultimate Guide To Men bonus - Value: $67</li>
+                            <li>The Passion Secrets Bonus - Value: $29</li>
+                            <li>The Love Games Bonus - Value: $29</li>
+                            <li>The Dirty Talk Phrases - Value: $37</li>
+                            <li>The Power Phrases - Value: $17</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-30 tobox">
+                    <div class="well well_thin">
+                        <h5 class="font-bold font-novo" style="color:#cc0000; text-transform: uppercase;">Satisfaction &
+                            Security Guaranteed</h5>
+                        <div class="row">
+                            <div class="col-sm-14 left_part">
+                                <p><img src="https://2.datingadviceguru.com/sp/images/guarantee1.png" class="guarantee" alt="guarantee seal">If you're
+                                    not completely satisfied, send me a quick email within 90 days for a full refund...
+                                    <strong class="font-brand">No Fine Print. No hassle.</strong>.
+                                </p>
+                            </div>
+                            <div class="col-sm-16 right_part">
+                                <p><img src="https://2.datingadviceguru.com/sp/images/SecurityGuarantee.png" class="security_seal"
+                                        alt="security guarantee">Your order is processed by a trusted,
+                                    <strong>secure</strong> server, which uses advanced 128-bit encrypted SSL.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-30 tobox">
+                    <div class="well">
+                        <h3 class="font-novo" style="color:#cc0000">And...</h3>
+                        <ul class="bullet-points bullet-points-spacing">
+                            <li>
+                                <span class="font-brand">Your order is backed by my 90-day money-back guarantee</span>
+                            </li>
+                            <li>
+                                <span class="font-brand">Your order is processed by
+                                    a trusted, secure server.
+
+                            </li>
+                            <li>
+                                <span class="font-brand">You will receive access to the entire program immediately;
+                                    there are no shipping fees.</span>
+                            </li>
+                        </ul>
+                        <hr>
+                        <a name="order_starts_here"> </a>
+                        <h5 class="old-price">
+                            Total Value: $423.00</h5>
+                        <h4 class="new-price">
+                            <del>$97</del> &nbsp; <del>$78</del> &nbsp; ONLY $48
+                        </h4>
+                        </h4>
+                        <div class="centered">
+                            <form action="https://response.alphaconfidence.com/add_user_new.php" method="POST"
+                                class="form-inline email-form" id="checkoutForm">
+                                <input type="hidden" name="meta_adtracking" value="vsl-pphrases1" />
+                                <input type="hidden" name="new_format" value="1" />
+                                <input type="hidden" name="aid" value="110" />
+                                <input type="hidden" name="infusion_xid" id="infusion_xid"
+                                    value="42af14153588277756c51bf69fbc8d71" />
+                                <input type="hidden" name="campaign_token" value="rITHL" />
+                                <input type="hidden" name="infusionsoft_version" value="1.29.6.37" />
+                                <input type="hidden" name="redirect_to" id="redirect_to"
+                                    value="http://89.203724420.pay.clickbank.net/?cbfid=29809&cbskin=22255&cbexit=64&cbtimer=580&vtid=ppopta" />
+                                <input type="hidden" name="tag1" value="2303" />
+                                <input type="hidden" name="tag2" value="1978" />
+                                <input type="hidden" name="tag3" value="0" />
+                                <table border="0" width="100%" cellpadding="7" cellspacing="0"
+                                    style="border:1px solid #ccc; margin:7px auto; margin-top:15px; max-width:650px">
+                                    <tr>
+                                        <td width="80" align="center">
+                                            <span class="arrowright">&#x27A5;</span> <INPUT id="ppic" name="vip" value="true" style="-o-transform: scale(1.3); width:20px; height:20px; -moz-transform: scale(1.3);" checked="checked" type="checkbox" onclick="if (!window.__cfRLUnblockHandlers) return false; change_link();" data-cf-modified-6b81677f9de966de3af51769-="">
+                                            <br>
+                                            <span
+                                                style="margin-top:1px; font-size:11px; font-weight:bold; color:#cc0000;">OPTIONAL</span>
+                                        </td>
+                                        <td align="left" width="*" style="font-size:15px;">
+                                            Also sign me up for the Perfect Passion Insiders club<br>(<strong>30-DAY
+                                                FREE TRIAL</strong> - 37.00 per month - Cancel ANYTIME!)</td>
+                                    </tr>
+                                </table>
+                                <br>
+                                <div class="row">
+                                    <div class="col-md-11">
+                                        <label for="formEmail">Enter Your Email</label>
+                                    </div>
+                                    <div class="col-md-15">
+                                        <input type="text" name="Contact0Email" id="formEmail"
+                                            placeholder="Enter your email" class="form-control" autocomplete="email"
+                                            required>
+                                        <br>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-xs-30">
+
+                                        <div class="checkbox-recaptcha">
+                                            <div class="contain">
+
+                                                <label class="label-captcha"> I'm not a robot
+                                                    <input type="checkbox" class="recaptcha">
+                                                    <span class="checkmark"></span>
+                                                </label>
+
+                                                <span><img src="https://2.datingadviceguru.com/includes/captcha-icon.png" alt=""></span>
+                                            </div>
+                                        </div>
+                                        <!-- checkbox recaptcha -->
+
+                                        <input id="submitBtn" class="order-now checkoutlink get-access" type="image"
+                                            src="https://2.datingadviceguru.com/sp/images/getaccessnow.gif" value="Subscribe"><a href="#"></a>
+                                    </div>
+                                </div>
+                            </form>
+                            <br>
+                            <img src="https://2.datingadviceguru.com/sp/images/paymentsprotected.png" class="img-max-width" alt="">
+                            <br>
+                            <br>
+                            <div style="font-size:13px; text-align:left;" id="show1">
+                                <span style="background:#FFFF00">*Please Read*</span> Note that the bonus free trial to
+                                the Perfect Passion Insiders club is <strong>completely optional</strong> -
+                                <strong>HOWEVER</strong> most of our members will opt for this opportunity as you'll be
+                                learning more advanced skills for building your intimate connection and without the
+                                <strong>Perfect Passion Insiders club</strong> you'd be missing out. (You don't need to
+                                do anything, just hit the add to cart button below to get instant access to Passion
+                                Phrases and the bonus free trial of the Perfect Passion Insiders club.) If you decide to
+                                stay on after your free trial, it's only $37 per month - and you can cancel ANYTIME! And
+                                each week you'll receive brand new love & commitment secrets including: <strong>Insider
+                                    Tips & Advanced Desire Secrets Videos</strong>, and more interviews with dating
+                                gurus.
+                            </div>
+                            <div style="font-size:13px; text-align:left; display:none;" id="show2">
+                                <span style="background:#FFFF00">*Please Read*</span> This is a one time - there will be
+                                no monthly charges on your credit card. Click the ORDER NOW button below, fill in your
+                                information, and you'll get instant access to the entire Connection Code program (with
+                                all the bonuses!).
+                            </div>
+                        </div>
+                    </div>
+                    <div class="well well_thin">
+                        <h5 class="font-bold font-novo" style="color:#cc0000; text-transform: uppercase;">Privacy &
+                            Support Guaranteed</h5>
+                        <img src="https://2.datingadviceguru.com/sp/images/privacyprotect.png" alt="Privacy Guarantee" class="guarantee2">
+                        <p>We will <strong class="font-brand"><u>never</u></strong> disclose any of your personal
+                            information.</p>
+                        <p>For all questions don't hesitate to contact our support; we will be pleased to assist at any
+                            time.</p>
+
+                        <p class="font-bold"><a href="#"><strong>Email
+                                    us</strong></a> &nbsp;|&nbsp; Address: <span class="font-brand">PO Box 5845, Salem,
+                                OR 97304</span></p>
+
+                    </div>
+
+                    <div class="well">
+                        <h3 class="font-novo" style="color:#cc0000; text-transform: uppercase;">Success Stories</h3>
+                        <div class="success_stories">
+                            <img src="https://2.datingadviceguru.com/sp/files/3-user_image-face3.jpg" align="right" class="test_right">"Carlos, your
+                            programs have been <strong>so powerful for me!</strong> I'm a <em>50yr old woman</em>, never
+                            married... I'm so proud of the way I used what I learned from you that I just had to share
+                            how well it worked. I feel so good and confident - Keep doing what you do! I think you're
+                            amazing and I love your style!"<BR>&mdash; <strong style="color:navy;">Laura H, Los Angeles
+                                CA</strong>
+                        </div>
+                        <div style="clear:both;"></div>
+
+                        <div class="success_stories">
+                            <img src="https://2.datingadviceguru.com/sp/files/1-user_image-face1.jpg" align="right" class="test_right">"I got your
+                            programs because I was losing hope... Now my confidence has skyrocketed - I'm happier with
+                            myself (alone <u>or</u> dating), men treat me well because I understand how to show my value
+                            and have more FUN. I even won my ex back! Did I also mention <strong>WAY less
+                                stress?</strong>"<BR>&mdash; <strong style="color:navy;">Edna R, Missouri</strong>
+                        </div>
+                        <div style="clear:both;"></div>
+
+                        <div class="success_stories" style="border-bottom:0px;">
+                            <img src="https://2.datingadviceguru.com/sp/files/2-user_image-morpheus-58d643d1-6c93-477b-8b0f-b3d3a6d69259-v2.jpg"
+                                align="right" class="test_right">"I now have the confidence to date the men I want. I
+                            feel like <strong>I will be able to find a good man quicker</strong> and have the healthy,
+                            loving, supportive relationship I've always desired. There is no other program like yours
+                            out there - it's so informative, clear, accessible and affordable!"<BR>&mdash; <strong
+                                style="color:navy;">Christie P, Austin TX</strong>
+                        </div>
+                        <div style="clear:both;"></div>
+
+
+                    </div>
+                </div>
+
+                <div class="centered visible-xs">
+                    <br>
+                    <a href="#" class="order-now checkoutlink">
+                        <img src="https://2.datingadviceguru.com/sp/images/getaccessnow.gif" class="img-max-width" alt="">
+                    </a>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div id="clickbank_text">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-26 col-md-offset-2 col-sm-28 col-sm-offset-1">
+                        <p class="font-xs" style="font-size: 0.65em; line-height: 1.4em;">ClickBank is the retailer of
+                            products on this site. CLICKBANK&reg; is a registered trademark of Click Sales Inc., a
+                            Delaware corporation located at 1444 S. Entertainment Ave., Suite 410 Boise, ID 83709, USA
+                            and used by permission. ClickBank's role as retailer does not constitute an endorsement,
+                            approval or review of these products or any claim, statement or opinion used in promotion of
+                            these products.</p>
+                    </div>
+                </div>
+            </div>
+            <div id="contact_info"
+                style="text-align:center; font-size:0.9em; color:#333; padding:12px; background:#eeeeee; display:none;">
+                For Product Support, please contact the vendor <a target="_blank" style="text-decoration:underline;"
+                    href="#">HERE</a>.<BR><BR>
+                For Order Support, please contact ClickBank <a target="_blank" style="text-decoration:underline;"
+                    href="#">HERE</a>.
+            </div>
+
+            <script data-cfasync="false" src="https://2.datingadviceguru.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+            <script type="6b81677f9de966de3af51769-text/javascript">
+                function OpenSupport() {
+                    document.getElementById('contact_info').style.display = 'block';
+                    return false;
+                }
+            </script>
+
+
+        </div>
+        <div id="disclaimer" class="disclaimer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-13 col-md-offset-2 col-sm-14 col-sm-offset-1">
+                        <p class="hidden-xs" style="color: #666; font-size: 0.85em;">
+                            <!-- <a href="#" style="text-decoration: underline;">Get Started</a>&nbsp; |&nbsp;--><a href="#" target="_blank"
+                                style="text-decoration: underline;">Members Login</a>&nbsp; |&nbsp;<a href="#" onclick="if (!window.__cfRLUnblockHandlers) return false; OpenSupport(); return false;" style="text-decoration: underline;" data-cf-modified-6b81677f9de966de3af51769-="">Contact
+                                Us</a>
+                        </p>
+                        <p class="visible-xs text-center" style="color: #666; font-size: 0.85em;"><a href="#"
+                                style="text-decoration: underline;">Get Started</a>&nbsp; |&nbsp;<a href="#" target="_blank"
+                                style="text-decoration: underline;">Members Login</a>&nbsp; |&nbsp;<a href="#" onclick="if (!window.__cfRLUnblockHandlers) return false; OpenSupport(); return false;" style="text-decoration: underline;" data-cf-modified-6b81677f9de966de3af51769-="">Contact
+                                Us</a></p>
+                    </div>
+                    <div class="col-md-13 col-sm-14">
+                        <p class="text-right hidden-xs" style="color: #666 !important; font-size: 0.8em;">
+                            &copy; 2020 DatingAdviceGuru.com</p>
+                        <p class="visible-xs text-center" style="color: #666 !important; font-size: 0.8em;"><br>
+                            &copy; 2020 DatingAdviceGuru.com<br></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="tr"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.1.0/js.cookie.min.js" type="6b81677f9de966de3af51769-text/javascript"></script>
+    <script type="6b81677f9de966de3af51769-text/javascript">
+
+        /** start repeat visit functions **/
+        var viewed33 = 0;
+        if (Cookies.get('viewed33')) {
+            viewed33 = Cookies.get('viewed33') + 1;
+            setTimeout(function () { document.getElementById('hidden_reveal').style.display = 'block'; }, 3000);
+        } else {
+            Cookies.set('viewed33', 1, { expires: 45 });
+            setTimeout(function () { document.getElementById('hidden_reveal').style.display = 'block'; }, 1020000);
+        }
+
+
+
+        /*
+        
+                    $('.submitbtn').click(function() {
+                        if($(this).hasClass('openedOrder')){
+                            scrollToAnchor('order_starts_here',-40);
+                        } else {
+        
+                            $('.submitbtn').each(function() {
+                                $(this).addClass('openedOrder');
+                                $('body').addClass('bodyOrderOpened');
+                            });
+                            $('#vslContent').slideUp();
+                            $('#orderContent').slideDown(function(){
+                                $('html, body').animate({
+                                    scrollTop: $("#orderContent").offset().top
+                                }, 700)
+                            });
+                        }
+                    });
+        */
+
+        /** end content reveal **/
+
+        /** scroll to top **/
+        $('a[href*="#"]:not([href="#"])').click(function () {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+                var target = $(this.hash);
+                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                if (target.length) {
+                    $('html, body').animate({
+                        scrollTop: target.offset().top
+                    }, 500);
+                    return false;
+                }
+            }
+        });
+
+        /** end scroll to top **/
+
+
+
+    </script>
+
+
+    <script type="6b81677f9de966de3af51769-text/javascript">
+
+        function HideSalesLetter() {
+            document.getElementById('go2salespage').style.display = 'none';
+        }
+
+        function ShowLearnMore() {
+            document.getElementById('mobile_footer').style.display = 'block';
+        }
+
+        if (window.screen.width < 601) {
+            setTimeout("ShowLearnMore()", 5000);
+        }
+
+        setTimeout("HideSalesLetter()", 30000);
+
+        function change_link() {
+            if (document.getElementById('ppic').checked) {
+                document.getElementById('infusion_xid').value = '42af14153588277756c51bf69fbc8d71';
+                document.getElementById('show1').style.display = 'block';
+                document.getElementById('show2').style.display = 'none';
+                document.getElementById('redirect_to').value = 'http://89.203724420.pay.clickbank.net/?cbfid=29809&cbskin=22255&cbexit=64&cbtimer=580&vtid=ppopta';
+            }
+            else {
+                document.getElementById('infusion_xid').value = '176787a312156b2827af84e01a9834a9';
+                document.getElementById('show2').style.display = 'block';
+                document.getElementById('show1').style.display = 'none';
+                document.getElementById('redirect_to').value = 'http://86.203724420.pay.clickbank.net/?cbfid=29809&cbskin=22255&cbexit=64&cbtimer=580&vtid=ppopta';
+            }
+
+        }
+
+    </script>
+
+
+    <script type="6b81677f9de966de3af51769-text/javascript">
+
+
+
+    </script>
+
+    <!-- Added by Ramon for Captcha -->
+    <script src="https://2.datingadviceguru.com/includes/script.js" type="6b81677f9de966de3af51769-text/javascript"></script>
+    <link rel="stylesheet" href="https://2.datingadviceguru.com/includes/style.css">
+
+
+    <!-- ClickBank Trust Badge -->
+    <script src='//cbtb.clickbank.net/?vendor=203724420' type="6b81677f9de966de3af51769-text/javascript"></script>
+
+    <div id="sitelock_shield_logo" class="fixed_btm"
+        style="bottom:0;position:fixed;_position:absolute;right:10px; bottom:10px"">
+<a href="#" onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.sitelock.com/verify.php?site=www.datingadviceguru.com','SiteLock','width=600,height=600,left=160,top=170');" data-cf-modified-6b81677f9de966de3af51769-="">
+        <img class="img-responsive" alt="SiteLock" title="SiteLock"
+            src="https://2.datingadviceguru.com//shield.sitelock.com/shield/www.datingadviceguru.com" /></a>
+    </div>
+
+
+
+<script src="https://2.datingadviceguru.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="6b81677f9de966de3af51769-|49" defer></script></body>
+
+</html>
